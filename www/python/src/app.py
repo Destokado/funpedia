@@ -3,7 +3,6 @@ import os
 import flask
 import mwoauth
 import yaml
-from flask import request, Response
 
 
 
@@ -12,9 +11,6 @@ app = flask.Flask(__name__)
 __dir__ = os.path.dirname(__file__)
 app.config.update(
     yaml.safe_load(open(os.path.join(__dir__, 'config.yaml'))))
-
-if __name__ == '__main__':
-    app.run_server(host='0.0.0.0', threaded=True, debug=True)
 
 ####APP.ROUTE####
 @app.route('/login/')
@@ -73,13 +69,6 @@ def logout():
     """Log the user out by clearing their session."""
     flask.session.clear()
     return flask.redirect(flask.url_for('index'))
-
-
-@app.route('/git-pull/', methods=['POST'])
-def respond():
-    print(request.json);
-    os.system('git pull')
-    return Response(status=200)
 
 
 @app.errorhandler(404)

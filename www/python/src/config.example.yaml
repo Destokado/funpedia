@@ -1,0 +1,6 @@
+# Copy this file to config.yaml and fill it in. Never commit config.yaml.
+SECRET_KEY: change-me
+APPLICATION_ROOT: /
+OAUTH_MWURI: https://meta.wikimedia.org/w/index.php
+CONSUMER_KEY: change-me
+CONSUMER_SECRET: change-me

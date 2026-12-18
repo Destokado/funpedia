@@ -249,3 +249,14 @@ www/python/src/config.yaml
 ./.viminfo
 ./.kube
 /.toolskube
+
+# Secrets and personal files from the Toolforge home directory
+www/python/src/config.yaml
+replica.my.cnf
+.kube/
+.toolskube/
+.bash_history
+.gitconfig
+.viminfo
+*.key
+*.crt
